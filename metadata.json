@@ -1,0 +1,6 @@
+{
+  "name": "Our Little World",
+  "description": "A romantic New Year 2027 digital keepsake filled with memories, love notes, and dreams made especially for Nouran.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
